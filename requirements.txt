@@ -1,0 +1,15 @@
+# Core MCP SDK (FastMCP server + ClientSession client)
+mcp>=1.20.0,<2.0.0
+
+# Ollama Python client (LLM + tool calling)
+ollama>=0.4.7,<1.0.0
+
+# Web interface
+streamlit>=1.40.0,<2.0.0
+
+# Environment configuration
+python-dotenv>=1.0.1,<2.0.0
+
+# Direct runtime dependencies used by the agent/server modules
+httpx>=0.27.0,<1.0.0
+pydantic>=2.7.0,<3.0.0

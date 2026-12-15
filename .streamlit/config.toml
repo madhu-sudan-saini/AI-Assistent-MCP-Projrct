@@ -1,0 +1,13 @@
+[theme]
+primaryColor = "#6366F1"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+font = "sans serif"
+
+[server]
+# Streamlit Cloud runs the app behind a proxy and has no interactive terminal.
+# With headless = false, Streamlit blocks on its first-run "enter your email"
+# prompt, the server never binds to its port, and the platform health check
+# fails with "connection refused". Keep this true for both local and cloud runs.
+headless = true

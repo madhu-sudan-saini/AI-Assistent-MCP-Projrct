@@ -1,0 +1,18 @@
+﻿flowchart TD
+    A["User"] --> B["Streamlit Application - app.py"]
+    B --> C["AI Agent - ai_agent.py"]
+    C --> D["Local LLM - Ollama"]
+    C --> E["MCP Client"]
+    E --> F["MCP Server"]
+    F --> G["Tool 1"]
+    F --> H["Tool 2"]
+    F --> I["Tool 3"]
+
+    G --> F
+    H --> F
+    I --> F
+    F --> E
+    E --> C
+    D --> C
+    C --> B
+    B --> A
